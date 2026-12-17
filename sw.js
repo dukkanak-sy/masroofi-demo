@@ -1,11 +1,11 @@
-const CACHE_NAME = "masroofi-v1.3";
+const CACHE_NAME = "masroofi-v1.4";
 
 const FILES_TO_CACHE = [
   "./",
   "./index.html",
   "./manifest.json",
-  "./icon-512.png",
-  "./file_0000000090988210a438a2225e3f4219.png"
+  "./icon-192.png",
+  "./icon-512.png"
 ];
 
 self.addEventListener("install", event => {
